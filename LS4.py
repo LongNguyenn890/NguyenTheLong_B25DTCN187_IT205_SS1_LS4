@@ -1,0 +1,11 @@
+patient_id = input('Nhap ma benh nhan: ')
+temp = float(input('Nhiet do co the: '))
+heart_rate = int(input('Nhip tim: '))
+                 
+print('--- Ket qua chuan hoa du lieu ---')
+print(f'Ma benh nhan {patient_id}')
+print(f'Nhiet do co the {temp} do C')
+print(f'=> Kieu du lieu he thong ghi nhan: {type(temp)}')
+print(f'Nhip tim {heart_rate} nhip/phut')
+print(f'=> Kieu du lieu he thong ghi nhan: {type(heart_rate)}')
+print('----------------------')
